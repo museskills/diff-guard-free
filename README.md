@@ -71,3 +71,5 @@ skill, and an independent reviewer checklist.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Full pack ($49): https://museskills.gumroad.com/l/nojvkv
